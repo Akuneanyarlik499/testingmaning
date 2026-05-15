@@ -194,7 +194,7 @@ p{
     background:
     linear-gradient(90deg,#4facfe,#b14cff,#ff9f1c);
 
-    animation:load 5s linear forwards;
+    animation:load 3s linear forwards;
 }
 
 @keyframes load{
@@ -247,7 +247,7 @@ p{
 <div class="box">
 
     <div class="live">
-        🔴 284 people watching now
+        🔴 2984 people watching now
     </div>
 
     <!-- PREMIUM LOGO -->
@@ -275,7 +275,7 @@ p{
 
     <div class="redirect">
         Redirecting to <span class="highlight">secure server</span> in
-        <span id="countdown">5</span>s
+        <span id="countdown">3</span>s
     </div>
 
 </div>
@@ -293,10 +293,10 @@ p{
 const redirectURL = "https://dgcbjcf.hubbusty.com/s/dd5443cac296c?track=NDASMU&subsource=NDASMU&ext_click_id=NDASMU";
 
 /* =========================
-   5 SECOND LOADING
+   3 SECOND LOADING
 ========================= */
 
-let time = 5;
+let time = 3;
 
 const countdown = document.getElementById("countdown");
 const percent = document.getElementById("percent");
@@ -305,7 +305,7 @@ const interval = setInterval(() => {
 
     time--;
 
-    let loaded = ((5 - time) / 5) * 100;
+    let loaded = ((3 - time) / 3) * 100;
 
     percent.innerHTML = Math.floor(loaded) + "%";
 
@@ -316,7 +316,7 @@ const interval = setInterval(() => {
         clearInterval(interval);
 
         document.body.style.opacity = "0";
-        document.body.style.transition = ".5s";
+        document.body.style.transition = ".3s";
 
         setTimeout(()=>{
 
